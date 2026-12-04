@@ -1,5 +1,7 @@
 # Quarto Book Template
 
+[![License](https://img.shields.io/github/license/partrita/quarto-converter.svg)](https://github.com/partrita/quarto-converter/blob/main/LICENSE)
+
 This repository is a template for creating a Quarto book hosted on GitHub Pages, with dependencies managed by [Pixi](https://prefix.dev/).
 
 ## Project Structure
